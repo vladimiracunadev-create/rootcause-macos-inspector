@@ -44,13 +44,14 @@ Es un **sensor forense y de apoyo a la decisión**, no un antivirus ni un EDR: n
 bloquea por firma. Detecta indicios de comportamiento, deja registro y **complementa** a las
 defensas nativas de macOS y a tu solución de seguridad.
 
-Es la edición macOS de una familia de cuatro sensores que comparten idea, arquitectura y
+Es la edición macOS de una familia de cinco sensores que comparten idea, arquitectura y
 posicionamiento, con superficies nativas distintas:
 
 | Edición | Plataforma | Tecnología |
 |---|---|---|
 | [**Windows Inspector**](https://github.com/vladimiracunadev-create/rootcause-windows-inspector) | Windows 10/11 | Rust + egui |
 | **macOS Inspector** *(este repositorio)* | macOS 13+ | Rust + egui |
+| [**Linux Inspector**](https://github.com/vladimiracunadev-create/rootcause-linux-inspector) *(alfa)* | Linux | Python + Tk |
 | [**Web Inspector**](https://github.com/vladimiracunadev-create/rootcause-web-inspector) | Navegador | Extensión MV3 + Node |
 | [**Mobile Inspector**](https://github.com/vladimiracunadev-create/rootcause-mobile-inspector) | Android / iOS | Flutter |
 
